@@ -1,0 +1,1 @@
+# owasp_crs_wordpress_rules
